@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>opcode</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>7</int>
+        </entry>
+      </elementAttributes>
+      <pos x="320" y="-1120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>0-6</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>1*7</string>
+        </entry>
+      </elementAttributes>
+      <pos x="320" y="-1080"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>w_mem</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="-720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>inverterConfig</string>
+          <inverterConfig>
+            <string>In_4</string>
+            <string>In_5</string>
+            <string>In_3</string>
+            <string>In_7</string>
+          </inverterConfig>
+        </entry>
+        <entry>
+          <string>Inputs</string>
+          <int>7</int>
+        </entry>
+      </elementAttributes>
+      <pos x="400" y="-780"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>S-TYPE</string>
+        </entry>
+      </elementAttributes>
+      <pos x="420" y="-800"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="280" y="-740"/>
+      <p2 x="380" y="-740"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="-660"/>
+      <p2 x="380" y="-660"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="-680"/>
+      <p2 x="400" y="-680"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-760"/>
+      <p2 x="400" y="-760"/>
+    </wire>
+    <wire>
+      <p1 x="240" y="-700"/>
+      <p2 x="380" y="-700"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-780"/>
+      <p2 x="400" y="-780"/>
+    </wire>
+    <wire>
+      <p1 x="260" y="-720"/>
+      <p2 x="380" y="-720"/>
+    </wire>
+    <wire>
+      <p1 x="480" y="-720"/>
+      <p2 x="580" y="-720"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-1120"/>
+      <p2 x="320" y="-1080"/>
+    </wire>
+    <wire>
+      <p1 x="320" y="-1060"/>
+      <p2 x="320" y="-780"/>
+    </wire>
+    <wire>
+      <p1 x="240" y="-1060"/>
+      <p2 x="240" y="-700"/>
+    </wire>
+    <wire>
+      <p1 x="260" y="-1060"/>
+      <p2 x="260" y="-720"/>
+    </wire>
+    <wire>
+      <p1 x="200" y="-1060"/>
+      <p2 x="200" y="-660"/>
+    </wire>
+    <wire>
+      <p1 x="280" y="-1060"/>
+      <p2 x="280" y="-740"/>
+    </wire>
+    <wire>
+      <p1 x="220" y="-1060"/>
+      <p2 x="220" y="-680"/>
+    </wire>
+    <wire>
+      <p1 x="300" y="-1060"/>
+      <p2 x="300" y="-760"/>
+    </wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
